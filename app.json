@@ -1,0 +1,70 @@
+{
+  "expo": {
+    "name": "Family Shield",
+    "slug": "family-shield",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#6366f1"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.familyshield.app",
+      "infoPlist": {
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "We need your location to keep your family safe and show your real-time position to family members.",
+        "NSLocationWhenInUseUsageDescription": "We need your location to show your position to family members.",
+        "NSLocationAlwaysUsageDescription": "We need your location even when the app is closed to provide safety features.",
+        "NSContactsUsageDescription": "We need access to backup your contacts to the cloud.",
+        "NSPhotoLibraryUsageDescription": "We need access to backup your photos and videos to the cloud.",
+        "NSCameraUsageDescription": "We need camera access for profile pictures.",
+        "NSFaceIDUsageDescription": "We use Face ID for secure authentication."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#6366f1"
+      },
+      "package": "com.familyshield.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "READ_CONTACTS",
+        "WRITE_CONTACTS",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "CAMERA",
+        "USE_BIOMETRIC",
+        "USE_FINGERPRINT"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-location",
+      "expo-contacts",
+      "expo-media-library",
+      "expo-local-authentication",
+      [
+        "@react-native-mapbox-gl/maps",
+        {
+          "RNMapboxMapsDownloadToken": "sk.your_secret_token_here"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "your-project-id"
+      }
+    }
+  }
+}
